@@ -1,0 +1,5 @@
+{
+  "name": "LocalPlay — Ghana Game Hub",
+  "description": "A lightweight Progressive Web App for gamers in Ghana to connect, schedule matches, trade items, and access offline resources. Designed for low-data use and fast mobile performance.",
+  "requestFramePermissions": []
+}
